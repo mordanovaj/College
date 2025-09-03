@@ -1,0 +1,100 @@
+object FEdit: TFEdit
+  Left = 1126
+  Height = 255
+  Top = 235
+  Width = 400
+  BorderStyle = bsDialog
+  Caption = 'Редактирование записи'
+  ClientHeight = 255
+  ClientWidth = 400
+  DesignTimePPI = 120
+  OnShow = FormShow
+  Position = poMainFormCenter
+  LCLVersion = '3.8.0.0'
+  object Label1: TLabel
+    Left = 8
+    Height = 20
+    Top = 0
+    Width = 126
+    Caption = 'Название фильма'
+  end
+  object Label2: TLabel
+    Left = 10
+    Height = 20
+    Top = 48
+    Width = 93
+    Caption = 'Дата выпуска'
+  end
+  object Label3: TLabel
+    Left = 10
+    Height = 20
+    Top = 104
+    Width = 99
+    Caption = 'Кол-во частей'
+  end
+  object Label4: TLabel
+    Left = 10
+    Height = 20
+    Top = 160
+    Width = 80
+    Caption = 'Бесплтаная'
+  end
+  object EName: TEdit
+    Left = 10
+    Height = 28
+    Top = 24
+    Width = 100
+    TabOrder = 0
+  end
+  object Date: TDateEdit
+    Left = 10
+    Height = 28
+    Top = 72
+    Width = 129
+    CalendarDisplaySettings = [dsShowHeadings, dsShowDayNames]
+    DateOrder = doNone
+    ButtonWidth = 29
+    NumGlyphs = 1
+    MaxLength = 0
+    TabOrder = 1
+  end
+  object Col: TSpinEdit
+    Left = 10
+    Height = 28
+    Top = 128
+    Width = 63
+    MaxValue = 100
+    MinValue = 1
+    TabOrder = 2
+    Value = 1
+  end
+  object Money: TCheckBox
+    Left = 104
+    Height = 20
+    Top = 160
+    Width = 21
+    TabOrder = 3
+  end
+  object bCancel: TBitBtn
+    Left = 152
+    Height = 38
+    Top = 192
+    Width = 136
+    Cancel = True
+    Caption = 'Не сохранить'
+    Kind = bkCancel
+    ModalResult = 2
+    TabOrder = 4
+  end
+  object bSave: TBitBtn
+    Left = 21
+    Height = 38
+    Top = 192
+    Width = 121
+    Caption = 'Сохранить'
+    Default = True
+    Kind = bkOK
+    ModalResult = 1
+    TabOrder = 5
+  end
+end
